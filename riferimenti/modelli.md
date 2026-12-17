@@ -6,6 +6,9 @@ Modelli pronti da compilare e inoltrare, per qualunque settore. I segnaposto son
 - Regole comuni
 - Questionario per il cliente
 - Domanda per il cliente
+- Nota sulle fonti
+- Elenco delle ricerche da fare
+- Scheda per il lavoro fuori rete
 - Documento dello studio e delle proposte
 - Documento del tono di voce
 - Documento dei testi
@@ -15,6 +18,7 @@ Modelli pronti da compilare e inoltrare, per qualunque settore. I segnaposto son
 - Rapporto del revisore
 - Rapporto delle modifiche
 - Rapporto di consegna
+- Rapporto del controllo periodico
 - Guida per il cliente
 - Guida per chi mantiene il sito
 
@@ -33,7 +37,7 @@ Modelli pronti da compilare e inoltrare, per qualunque settore. I segnaposto son
 
 ## Questionario per il cliente
 
-Solo i fatti che nessuno studio può ricavare, in un messaggio solo, ordinati per importanza ([studio-e-proposte.md](studio-e-proposte.md), sezione "Chiedere solo i fatti"). Si tolgono le domande a cui il codice, il contesto o i materiali già ricevuti rispondono e quelle che non riguardano il settore, e si aggiungono, nella stessa forma (domanda semplice ed esempio con le parole di un cliente del settore), quelle che il settore chiede: per un prodotto in rete piani e prezzi, prova gratuita, pagamento e piattaforma, dove stanno i dati; per un ristorante menu, prenotazioni, allergeni; per un negozio orari, consegne, prodotti. Il registro (voi, Lei, tu) segue il modo in cui si parla con il cliente. Le risposte si riportano alla lettera nei documenti di lavoro, con la data e il numero della domanda, che diventa la fonte dei fatti pubblicati.
+Solo i fatti che nessuno studio può ricavare, in un messaggio solo, ordinati per importanza ([studio-e-proposte.md](studio-e-proposte.md), sezione "Chiedere solo i fatti"). Si tolgono le domande a cui il codice, il contesto o i materiali già ricevuti rispondono e quelle che non riguardano il settore, e si aggiungono, nella stessa forma (domanda semplice ed esempio con le parole di un cliente del settore), quelle che il settore chiede: per un prodotto in rete piani e prezzi, prova gratuita, pagamento e piattaforma, dove stanno i dati; per un ristorante menu, prenotazioni, allergeni; per un negozio orari, consegne, prodotti; per chi vende ad altre imprese chi decide l'acquisto, chi lo influenza e quanto dura una trattativa. Il registro (voi, Lei, tu) segue il modo in cui si parla con il cliente. Le risposte si riportano alla lettera nei documenti di lavoro, con la data e il numero della domanda, che diventa la fonte dei fatti pubblicati.
 
 ```
 Buongiorno NOME_REFERENTE,
@@ -50,92 +54,101 @@ Esempio: "Visite e igiene, otturazioni, devitalizzazioni, impianti, apparecchi t
 2. Quali sono i tre servizi che vorreste fare di più, e perché?
 Esempio: "Impianti, perché è il lavoro che sappiamo fare meglio. Poi apparecchi trasparenti. Poi igiene, perché porta pazienti nuovi."
 
-3. Dove lavorate? Da dove arrivano i clienti per un'urgenza, e da dove per un lavoro importante?
+3. Che cosa vorreste che la pagina vi portasse, in numeri e in quanto tempo? E quanto vale per voi, di solito, un cliente nuovo?
+Esempio: "Dieci pazienti nuovi al mese per gli impianti, entro sei mesi. Un paziente per gli impianti vale in media 2.000 euro."
+
+4. Dove lavorate? Da dove arrivano i clienti per un'urgenza, e da dove per un lavoro importante?
 Esempio: "Studio in centro a Bergamo. Per le urgenze vengono dalla città e dai paesi vicini, per gli impianti anche da Brescia."
 
-4. Nome, indirizzo, telefono e orari, scritti esattamente come nella vostra scheda Google, se l'avete.
+5. Nome, indirizzo, telefono e orari, scritti esattamente come nella vostra scheda Google, se l'avete.
 Esempio: "Studio Dentistico Rossi, via Roma 1, 24121 Bergamo, 035 000 0000, dal lunedì al venerdì 9:00-19:00."
 
-5. Come preferite che i clienti vi contattino (telefono, WhatsApp, modulo sul sito, email)? Chi risponde? Quando siete occupati, entro quanto richiamate, sempre, anche nei periodi di ferie?
+6. Come preferite che i clienti vi contattino (telefono, WhatsApp, modulo sul sito, email)? Chi risponde? Quando siete occupati, entro quanto richiamate, sempre, anche nei periodi di ferie?
 Esempio: "Telefono dello studio, risponde la segreteria. WhatsApp sul cellulare dello studio. Richiamiamo entro due ore; dopo le 18 il giorno dopo."
 
-6. A quale indirizzo email devono arrivare le richieste che partono dalla pagina?
+7. A quale indirizzo email devono arrivare le richieste che partono dalla pagina?
 Esempio: "segreteria@studiorossi.it"
 
-7. Da quanti anni fate questo lavoro? Avete recensioni, certificazioni o premi che si possono vedere da qualche parte? Scrivete solo ciò che potete dimostrare.
+8. Da quanti anni fate questo lavoro? Avete recensioni, certificazioni o premi che si possono vedere da qualche parte? Scrivete solo ciò che potete dimostrare.
 Esempio: "Lo studio è aperto dal 2009. Abbiamo 120 recensioni sulla scheda Google. Nessuna certificazione."
 
-8. Dati per il piè di pagina: denominazione, partita IVA e, per una società, sede, numero del Registro imprese e capitale versato.
+9. Dati per il piè di pagina: denominazione, partita IVA e, per una società, sede, numero del Registro imprese e capitale versato.
 Esempio: "Studio Dentistico Rossi S.r.l., P. IVA 01234567890, sede in via Roma 1, Bergamo, REA BG-123456, capitale versato 10.000 euro."
 
 IMPORTANTI
 
-9. Il primo appuntamento è gratuito o a pagamento? Entro quanti giorni lo date? Il preventivo è scritto, e in quanto tempo lo consegnate?
+10. Il primo appuntamento è gratuito o a pagamento? Entro quanti giorni lo date? Il preventivo è scritto, e in quanto tempo lo consegnate?
 Esempio: "Prima visita 50 euro, di solito entro una settimana. Preventivo scritto voce per voce, il giorno stesso."
 
-10. Che cosa potete promettere per iscritto a ogni cliente, sempre, senza eccezioni?
+11. Che cosa potete promettere per iscritto a ogni cliente, sempre, senza eccezioni?
 Esempio: "Il prezzo del preventivo non cambia senza il suo sì. Ogni cura si spiega prima di cominciare."
 
-11. Che garanzia date sul vostro lavoro? Che cosa copre, per quanto tempo, che cosa esclude? È scritta in un contratto o nel preventivo?
+12. Che garanzia date sul vostro lavoro? Che cosa copre, per quanto tempo, che cosa esclude? È scritta in un contratto o nel preventivo?
 Esempio: "Cinque anni sugli impianti, scritti nel preventivo. Non copre i danni da trauma."
 
-12. Possiamo pubblicare i prezzi? Se sì, quali, e con l'IVA inclusa o esclusa? Se no, da che cosa dipende il prezzo?
+13. Possiamo pubblicare i prezzi? Se sì, quali, e con l'IVA inclusa o esclusa? Se no, da che cosa dipende il prezzo?
 Esempio: "Solo l'igiene, 80 euro IVA inclusa. Per il resto dipende dal numero di denti da curare e dai materiali."
 
-13. Chi lavora con voi e chi fa che cosa? Possiamo scrivere i vostri nomi sulla pagina, anche senza foto?
+14. Chi lavora con voi e chi fa che cosa? Possiamo scrivere i vostri nomi sulla pagina, anche senza foto?
 Esempio: "La dottoressa Rossi fa impianti e chirurgia, il dottor Bianchi gli apparecchi, poi due igieniste e una persona in segreteria. I nomi dei due dottori sì, gli altri no."
 
-14. Quante richieste nuove riuscite a seguire in una settimana? Se in un giorno ne arrivassero dieci, riuscireste a rispondere a tutti in giornata?
+15. Quante richieste nuove riuscite a seguire in una settimana? Se in un giorno ne arrivassero dieci, riuscireste a rispondere a tutti in giornata?
 Esempio: "Fino a 20 a settimana. Sì, la segreteria richiama tutti in giornata."
 
-15. Quali domande vi fanno sempre i clienti, al telefono o al primo incontro?
+16. Quali domande vi fanno sempre i clienti, al telefono o al primo incontro?
 Esempio: "Quanto costa? Fa male? Quante sedute servono? Si può pagare a rate?"
 
-16. Perché un cliente dovrebbe scegliere voi? Che cosa fate diversamente dagli altri, da quello che avete visto?
+17. Perché un cliente dovrebbe scegliere voi? Che cosa fate diversamente dagli altri, da quello che avete visto?
 Esempio: "Altrove il preventivo cambia a metà cura. Noi lo scriviamo voce per voce e non lo cambiamo."
 
-17. Quali concorrenti conoscete nella vostra zona?
-Esempio: "Due studi in città, che si chiamano NOME e NOME, e una catena di centri dentistici in periferia."
+18. Avete qualcosa che gli altri non hanno e che si può mostrare: dati vostri, casi documentati, un modo di lavorare con un nome, foto o video veri del vostro lavoro?
+Esempio: "Facciamo la TAC in studio, così il piano di cura è pronto il giorno stesso. Abbiamo foto vere dello studio e delle attrezzature."
 
-18. Usate WhatsApp per lavoro? Va bene se i clienti vi mandano lì foto o documenti?
+19. Quali concorrenti conoscete nella vostra zona, anche senza sito? A chi sono andati gli ultimi clienti che avete perso, e perché?
+Esempio: "Due studi in città, che si chiamano NOME e NOME, e una catena di centri dentistici in periferia. Gli ultimi due pazienti persi sono andati alla catena, per il prezzo."
+
+20. Usate WhatsApp per lavoro? Va bene se i clienti vi mandano lì foto o documenti?
 Esempio: "Sì, con WhatsApp Business. Le foto delle lastre ci aiutano a capire prima."
 
 UTILI PER COMPLETARE
 
-19. Come si svolge il lavoro, passo per passo, dal primo contatto alla fine?
+21. Come si svolge il lavoro, passo per passo, dal primo contatto alla fine?
 Esempio: "Telefonata, prima visita con lastra, preventivo, cure in due o tre sedute, controllo dopo sei mesi."
 
-20. Quanto durano di solito i servizi principali?
+22. Quanto durano di solito i servizi principali?
 Esempio: "Igiene 45 minuti. Un impianto: intervento di un'ora, poi tre mesi prima della corona."
 
-21. Come si paga: acconto, a fine lavoro, a rate, con quali metodi?
+23. Come si paga: acconto, a fine lavoro, a rate, con quali metodi?
 Esempio: "Acconto del 30% all'inizio, il resto a fine cura. Carta, bonifico, rate senza interessi fino a 12 mesi."
 
-22. Aiutate i clienti con documenti, rimborsi o detrazioni?
+24. Aiutate i clienti con documenti, rimborsi o detrazioni?
 Esempio: "Sì, diamo la fattura per la detrazione e compiliamo i moduli delle assicurazioni sanitarie."
 
-23. Con i clienti date del tu o del Lei?
+25. Con i clienti date del tu o del Lei?
 Esempio: "Del Lei, tranne con i ragazzi."
 
-24. Che cosa avete già: logo, colori, caratteri, foto con il permesso di usarle, testi, profili social, scheda Google, accesso a Search Console?
-Esempio: "Il logo in PDF, la scheda Google, una pagina Facebook. Le foto dello studio sono nostre."
+26. Che cosa avete già: logo, colori, caratteri, foto con il permesso di usarle, testi, profili social, scheda Google, accesso a Search Console o alle statistiche del sito, un elenco delle richieste ricevute?
+Esempio: "Il logo in PDF, la scheda Google, una pagina Facebook. Le foto dello studio sono nostre. In un foglio segniamo da dove arriva ogni paziente nuovo."
 
-25. C'è qualcosa che non volete sulla pagina?
+27. Potete mandarci il testo delle ultime 30 richieste ricevute (email, messaggi, appunti delle telefonate), togliendo nomi, numeri e indirizzi? Ci servono le parole che usano i clienti, non chi sono.
+Esempio: "Vi mandiamo una ventina di email, con i nomi cancellati."
+
+28. C'è qualcosa che non volete sulla pagina?
 Esempio: "Nessuna foto dei pazienti. Nessun prezzo degli impianti."
 
-26. Dove sarà pubblicata la pagina (fornitore e piano dell'hosting) e chi ne ha gli accessi?
+29. Dove sarà pubblicata la pagina (fornitore e piano dell'hosting) e chi ne ha gli accessi?
 Esempio: "Hosting condiviso con PHP, gli accessi li ha il nostro tecnico."
 
-27. Vi servono mappe, video, prenotazioni online, chat o statistiche di altri fornitori?
+30. Vi servono mappe, video, prenotazioni online, chat o statistiche di altri fornitori?
 Esempio: "Ci piacerebbe la mappa per arrivare allo studio."
 
-28. Quante persone lavorano nell'impresa e qual è, a grandi linee, il fatturato annuo? Il sito riceve contributi pubblici? Ci serve per sapere quali obblighi di accessibilità valgono.
+31. Quante persone lavorano nell'impresa e qual è, a grandi linee, il fatturato annuo? Il sito riceve contributi pubblici? Ci serve per sapere quali obblighi di accessibilità valgono.
 Esempio: "Siamo in sei, fatturato sotto i due milioni, nessun contributo."
 
-29. Siete iscritti a un ordine o a un albo, e in quale Paese avete preso il titolo? La vostra attività ha bisogno di un'autorizzazione? Vi siete impegnati a usare un organismo di conciliazione per le controversie con i clienti? Il vostro settore ha regole sulla pubblicità che conoscete?
+32. Siete iscritti a un ordine o a un albo, e in quale Paese avete preso il titolo? La vostra attività ha bisogno di un'autorizzazione? Vi siete impegnati a usare un organismo di conciliazione per le controversie con i clienti? Il vostro settore ha regole sulla pubblicità che conoscete?
 Esempio: "Albo degli odontoiatri di Bergamo, laurea in Italia. Nessuna conciliazione. Sappiamo che non possiamo fare promozioni."
 
-30. C'è qualche sito, anche di un altro settore, che vi piace molto o che non sopportate? Basta il nome o l'indirizzo e una parola sul perché.
+33. C'è qualche sito, anche di un altro settore, che vi piace molto o che non sopportate? Basta il nome o l'indirizzo e una parola sul perché.
 Esempio: "Ci piace il sito di un hotel di montagna: calmo, foto grandi. Non sopportiamo le pagine piene di scritte che si muovono."
 
 Grazie. Se una domanda non è chiara, rispondete pure "non so": la sistemiamo insieme.
@@ -185,6 +198,95 @@ Chi lo lancia: NOME O RUOLO.
 Che cosa si fa con la risposta: AZIONE.
 ```
 
+## Nota sulle fonti
+
+Va nella risposta a chi usa la skill, subito dopo il controllo all'avvio ([fonti-e-automazione.md](fonti-e-automazione.md), sezione "Controllo all'avvio"). Elenca solo le fonti mancanti che cambierebbero lo studio, in ordine di guadagno rispetto alla fatica, e non chiede di aspettare: il lavoro è già partito.
+
+```
+Sto studiando con ciò che c'è: FONTI DISPONIBILI, IN UNA RIGA.
+
+Con qualche aiuto in più lo studio diventa più preciso. In ordine di utilità:
+
+1. FONTE. Che cosa aggiunge: GUADAGNO, IN PAROLE SEMPLICI.
+   Quanto costa: TEMPO O DENARO.
+   Come si fa: PASSO 1. PASSO 2. PASSO 3.
+
+2. FONTE. Che cosa aggiunge: GUADAGNO.
+   Quanto costa: TEMPO O DENARO.
+   Come si fa: PASSO 1. PASSO 2. PASSO 3.
+
+Senza queste fonti lo studio va avanti lo stesso: le parti che ne dipendono restano segnate come "non osservate" nel documento.
+```
+
+Esempio di voce compilata:
+
+```
+1. Le ricerche su Google fatte da te. Che cosa aggiunge: le domande che Google mostra sotto i risultati, la risposta AI in cima con le fonti che cita, le attività nel riquadro della mappa; senza, di queste cose posso dire solo che non le ho viste.
+   Quanto costa: circa 40 minuti.
+   Come si fa: apri il file ricerche-da-fare.md. Fai le ricerche nell'ordine, salvando ogni pagina in PDF come spiega il file. Metti i PDF nella cartella materiali/ricerche.
+```
+
+## Elenco delle ricerche da fare
+
+Per la persona che fa le ricerche nel browser ([fonti-e-automazione.md](fonti-e-automazione.md), sezione "Ricerche fatte dalla persona"). Si salva come file nella cartella dei materiali e si tiene aperto accanto al browser.
+
+```
+# Ricerche da fare per NOME_IMPRESA
+Data: AAAA-MM-GG. Tempo: circa MINUTI minuti.
+
+Prima di cominciare
+- Usa sempre lo stesso browser, con l'accesso al tuo account Google.
+- Se non sei a CITTÀ, aggiungi "CITTÀ" alla fine di ogni ricerca su Google.
+- Salva i file nella cartella CARTELLA, con il nome indicato nella tabella.
+
+Su Google, per ogni ricerca
+1. Scrivi la ricerca così com'è, senza correggerla.
+2. Se in cima c'è una risposta scritta dall'AI, apri "Mostra altro".
+3. Sotto "Le persone chiedono anche", apri le prime quattro domande.
+4. Salva la pagina in PDF: menu del browser, Stampa, Salva come PDF.
+
+Negli assistenti (AI Mode, ChatGPT, Gemini, Copilot, Perplexity), per ogni domanda
+1. Apri una conversazione nuova.
+2. Incolla la domanda così com'è.
+3. Copia tutta la risposta, con le fonti e le domande suggerite in fondo, e incollala in un file di testo; oppure salvala in PDF.
+
+| N. | Dove | Ricerca o domanda | Nome del file | Fatto |
+|---|---|---|---|---|
+| 01 | Google | RICERCA | 01_AAAA-MM-GG.pdf | |
+| 02 | ChatGPT | DOMANDA | 02_AAAA-MM-GG.txt | |
+
+Le righe segnate con * si ripetono un altro giorno, in un file nuovo con la nuova data.
+```
+
+## Scheda per il lavoro fuori rete
+
+Per chi visita, telefona o scrive a un concorrente come farebbe un potenziale cliente ([fonti-e-automazione.md](fonti-e-automazione.md), sezione "Lavoro fuori rete"). Una scheda per concorrente, compilata subito dopo.
+
+```
+# Concorrente: NOME
+Data e ora: AAAA-MM-GG HH:MM. Canale: telefono, email, visita o materiale raccolto.
+
+Regole
+- Fai solo le domande che farebbe qualunque cliente.
+- Non dare dati falsi, non prenotare, non prendere impegni.
+- Non registrare. Scrivi gli appunti subito dopo.
+
+Domande da fare
+1. DOMANDA SUL PREZZO DEL SERVIZIO PRECISO.
+2. DOMANDA SUI TEMPI.
+3. Come si procede dal primo contatto?
+4. Che cosa è compreso e che cosa no?
+5. DOMANDA SULL'OBIEZIONE PIÙ FREQUENTE DEL SETTORE.
+
+Che cosa annotare
+- Come hanno risposto: dopo quanti squilli, oppure dopo quante ore all'email.
+- Che cosa hanno promesso, e con quali prove.
+- Come hanno spiegato il prezzo, con le cifre dette.
+- Parole e frasi usate, alla lettera.
+- A che cosa non hanno saputo rispondere.
+- Materiali ricevuti o fotografati: NOMI DEI FILE.
+```
+
 ## Documento dello studio e delle proposte
 
 Un solo documento, con la fonte (numero della domanda o identificativo della fonte) accanto a ogni affermazione, o "non misurato". Ogni studio parziale segue la forma di [studio-e-proposte.md](studio-e-proposte.md), sezione "Forma dei documenti di studio": sintesi in al massimo dieci righe, conclusioni con prova e grado, "Non determinato", tabella delle fonti.
@@ -192,6 +294,9 @@ Un solo documento, con la fonte (numero della domanda o identificativo della fon
 ```
 # Studio e proposte per NOME_IMPRESA
 Data: AAAA-MM-GG. Copre: SEZIONI. Non copre: ARGOMENTI, con il rimando a chi li copre.
+
+## Fonti dello studio
+| Fonte | Livello | Stato | Che cosa dà | Che cosa si perde senza |
 
 ## Pubblico
 Gruppi: chi decide, stato d'animo, paure, eventi che fanno partire la ricerca con il segnale, valore, zona.
@@ -211,12 +316,25 @@ Proposta di valore: una frase, con il prezzo se si pubblica.
 Non si promettono: risultati in percentuale, clienti, certificazioni, partnership, tempi non decisi, ALTRO.
 | Obiezione | Risposta | Prova |   (con una nota sull'origine delle obiezioni)
 | Affermazione che nessun concorrente fa | Concorrenti che la fanno (n su N) | Prova del cliente |
+| Sezione | Query servite | Che cosa dice che le altre pagine non dicono | Prova |
 Conseguenze per i messaggi.
 
 ## Parole chiave
 | Query | Intento | Volume con fonte e data | Cluster | Dove sta nella pagina | Prova |
 | Sezione | Cluster servito | Motivo |
 Query per la scheda Google; query rimandate ad altre pagine, con la stima del guadagno.
+
+## Domande agli assistenti AI
+Pannello con il codice del cluster e della persona per ogni domanda; motori, modelli, ripetizioni, luogo e data.
+| Domanda | Motore | Risposte riuscite | Ricerche più frequenti (k su N) | Marchi nominati (k su N) | Fonti più citate |
+
+## Concorrenti
+Tre elenchi (affari, anche fuori rete; risultati; risposte AI), ciascuno con la sua fonte.
+| Concorrente | Tipo | Sede | Title (caratteri) | h1 (caratteri) | Prezzo | Prove principali | Gratis | JSON-LD | llms.txt | Registro |
+Comunicazione: canali e formati, che cosa funziona e che cosa no con le frasi citate, test del logo (pagine che non lo superano, n su N).
+
+## Recensioni
+| Tema | Lodi | Critiche | Concorrenti in cui ricorre (n su N) | Frase tipica | Che cosa ne segue per la pagina |
 
 ## Tono di voce
 Rimando al documento del tono di voce.
@@ -244,6 +362,7 @@ Al massimo due alternative per elemento, ciascuna con il suo compromesso.
 ## Proposte oltre la pagina
 | Azione | Query o canale servito | Perché in quella posizione | Fonte | Compromessi |
 In ordine di ricavo atteso, dichiarato non misurato.
+Per ogni pagina proposta: intento, query, domande da coprire (comprese le ricerche degli assistenti), apporto nuovo, prove, invito.
 
 ## Domande per il cliente
 Voci D-NN nella forma del modello "Domanda per il cliente".
@@ -483,6 +602,41 @@ Proposte che cambiano l'aspetto e proposte oltre la pagina, in ordine di ricavo 
 ```
 
 Con il rapporto si consegnano la guida per il cliente, i sorgenti, il build, le prove (un comando le rilancia tutte), lo script che genera configurazione privata e chiavi e, se c'è un modulo sul server, lo script che recupera le richieste salvate; la struttura delle cartelle è in [codice-e-struttura.md](codice-e-struttura.md).
+
+## Rapporto del controllo periodico
+
+Per il controllo mensile o trimestrale di una landing pubblicata ([fonti-e-automazione.md](fonti-e-automazione.md), sezione "Controllo periodico"). Ogni numero ha accanto il valore precedente e la fonte.
+
+```
+# Controllo periodico di NOME_IMPRESA, MESE AAAA
+Tipo: mensile oppure trimestrale. Periodo: dal AAAA-MM-GG al AAAA-MM-GG.
+Fonti usate e fonti mancanti: RIGHE DEL REGISTRO DELLE FONTI.
+
+## In breve
+Tre righe: che cosa è cambiato, perché se lo si sa, che cosa si fa.
+
+## Numeri
+| Indicatore | Ora | Controllo precedente | Punto di partenza | Fonte |
+Impressioni e clic da Google, CTR, posizione media delle query principali, impressioni e clic nelle risposte AI di Google, citazioni in Bing, contatti per provenienza e servizio, recensioni nuove e voto medio.
+
+## Presenza nelle risposte AI
+| Motore | Modello | Risposte riuscite | Nominano l'impresa (n e %) | Concorrente più nominato (n e %) |
+Domande in cui l'impresa compare o sparisce rispetto al controllo precedente; modelli cambiati dal fornitore.
+
+## Concorrenti e recensioni
+Novità dei tre concorrenti principali (pagine, prezzi, recensioni); temi nuovi nelle recensioni, con il conteggio.
+
+## Variazioni e cause
+| Variazione | Causa | Prova |
+Una variazione senza prova porta "causa non determinata".
+
+## Interventi
+Al massimo tre, in ordine di effetto atteso. Si applica il primo; il controllo successivo ne misura l'effetto.
+| Intervento | Perché | Effetto atteso | Come si misura |
+
+## Domande aperte
+Voci D-NN nella forma del modello "Domanda per il cliente".
+```
 
 ## Guida per il cliente
 
