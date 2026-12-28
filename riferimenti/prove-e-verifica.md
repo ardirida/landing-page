@@ -89,7 +89,7 @@
 
 - **Logica:** prove unitarie (Vitest, Jest, PHPUnit, Pest, pytest) delle funzioni pure: validazione, codifica, calcoli, stati. Ogni funzione di calcolo e ogni regola (validazione dei campi, finestre dei limiti di frequenza, scadenza dei token, punteggio dei segnali sospetti) ha i suoi casi con i valori attesi scritti a mano.
 - **Percorsi:** prove end-to-end con Playwright sui percorsi principali (arrivo, navigazione, contatto, cambio di tema, menu, barra di contatto fissa), su telefono e computer, tema chiaro e scuro, con e senza JavaScript (`test.use({ javaScriptEnabled: false })`), con movimento ridotto (`page.emulateMedia({ reducedMotion: 'reduce', colorScheme: 'dark' })`). Anche l'arrivo da un'altra pagina e il ritorno con il tasto Indietro: la cache avanti e indietro può ripresentare la pagina con lo stato di prima (il modulo già inviato, il menu aperto).
-- **Comportamenti da provare sempre:** tema salvato applicato prima della prima resa e scadenza della scelta; tema che segue il sistema quando cambia; menu da tastiera (Invio apre, focus dentro, Maiusc+Tab gira, Esc chiude e riporta il focus); domande con `details` apribili da tastiera; corpo esatto della richiesta del modulo (campi ripuliti, consensi, campo trappola vuoto, chiave di idempotenza); tooltip mai al tocco; movimento ridotto senza animazioni; nessun effetto non previsto dalla grafica (comparse allo scorrimento, contatori, scorrimenti automatici).
+- **Comportamenti da provare sempre:** tema salvato applicato prima della prima resa e scadenza della scelta; tema che segue il sistema quando cambia; menu da tastiera (Invio apre, focus dentro, Maiusc+Tab gira, Esc chiude e riporta il focus); domande con `details` apribili da tastiera; corpo esatto della richiesta del modulo (campi ripuliti, consensi, campo trappola vuoto, chiave di idempotenza); tooltip mai al tocco; movimento ridotto senza animazioni; ogni effetto previsto dalla scheda visiva (scene ferme, strati, schede che si impilano, luce) parte, arriva alla fine e lascia tutto il contenuto leggibile, e senza supporto o senza JavaScript la pagina si vede finita.
 - **Console e CSP:** le prove end-to-end ascoltano gli eventi `console` (livello errore) e `pageerror` e falliscono se ne trovano, nei due temi e negli stati principali: zero errori, nessuna violazione della CSP, nessuna risorsa mancante. `errors-in-console` è anche un audit di Best practice.
 - **Link:** nessun link, ancora o risorsa rotta, compresi gli URL dentro JSON-LD, `robots.txt`, `sitemap.xml`, `llms.txt` e `security.txt`.
 - **Modulo sul server:** ogni caso di [moduli-ed-email.md](moduli-ed-email.md), sezione "Prove", con l'esito atteso scritto prima; richieste parallele per i doppi invii.
@@ -118,7 +118,7 @@
   CARTELLA è la cartella da controllare; materiali del cliente e citazioni alla lettera si escludono con altri `--exclude-dir` o `--exclude`. Output atteso: nessuna riga (uscita 1 di `grep`, che qui è il caso buono); ogni riga stampata è un file e una riga da riscrivere. Le prove di un controllo come questo lo lanciano in `C` e in `C.UTF-8` e confrontano l'output.
 - **Terze parti:** nessuna richiesta verso altri domini, nessun cookie (salvo quello tecnico ammesso) e nessun dato salvato nel browser prima di una scelta del visitatore: Playwright registra richieste, cookie e storage della pagina e la prova fallisce se ne trova.
 - **Trabocchi:** da 320 a 2560 px (18 larghezze), in 5 stati (pagina, menu aperto, informativa aperta, modulo con errori, modulo inviato), in Chromium, Firefox e WebKit, con i segnaposto e con i valori di lunghezza realistica: nessun elemento con testo diretto più largo della sua scatola (`scrollWidth > clientWidth + 1`), nessun elemento fuori dalla finestra, nessuno scorrimento orizzontale della pagina; esclusi gli elementi nascosti alla vista, il campo trappola e il link "Salta al contenuto". In più l'`h1` per intero nel primo schermo a 360×640 e a 1366×768. Sulle pagine d'errore servite a indirizzi annidati Playwright controlla che foglio di stile e caratteri si carichino e che la console non abbia errori. A bassa altezza, a 640×360 e a 320×256: nessun contenuto coperto da più di una barra fissa, nessun elemento con il focus coperto, azione principale raggiungibile.
-- **Pagina aperta da `file://`**, se lo si promette: Playwright apre il build da `file://` e controlla immagini caricate (larghezza naturale maggiore di zero), menu che si apre, tema che cambia, nessuna violazione della CSP in console; gli errori CORS dei precaricamenti dei caratteri si annotano come attesi.
+- **Pagina aperta con doppio clic:** `python3 SKILL_DIR/script/schermate.py --primo-schermo dist/index.html` la apre da `file://` e segnala immagini, fogli e script che non si caricano; Playwright controlla da lì menu che si apre, tema che cambia, nessuna violazione della CSP in console; gli errori CORS dei precaricamenti dei caratteri si annotano come attesi.
 - **Regressioni visive:** sezione "Regressioni visive e grafica approvata".
 
 ## Casi limite
@@ -142,6 +142,7 @@ Una riga che non si applica non sparisce: si barra, e sotto la tabella si dice p
 |---|---|---|
 | Rischi nel codice | script della skill | `bash SKILL_DIR/script/cerca-rischi.sh src` |
 | Prestazioni, accessibilità, SEO | Lighthouse | `npx lighthouse https://localhost:8443/ --output=json --output-path=reports/lh-1.json --chrome-flags="--headless=new"` |
+| Resa visiva | script della skill | `python3 SKILL_DIR/script/schermate.py --contrasto --fotogrammi --uscita reports/schermate https://localhost:8443/` |
 | Accessibilità | axe-core in Playwright | `npx playwright test tests/a11y` |
 | HTML | Nu Html Checker | `java -Dnu.validator.servlet.allow-forbidden-hosts=true -jar node_modules/vnu-jar/build/dist/vnu.jar --Werror https://localhost:8443/` (pagina servita; `--Werror` fa fallire anche sugli avvisi) |
 | Link | lychee o linkinator | `npx linkinator dist --recurse` |
@@ -175,6 +176,7 @@ SKILL_DIR è la cartella della skill, quella di SKILL.md. Le versioni e le opzio
 
 | Controllo | Superato quando |
 |---|---|
+| Resa visiva | ogni voce della griglia di [direzione-artistica.md](direzione-artistica.md) almeno 4 e media almeno 4,5, dopo almeno due giri e con il voto di un revisore indipendente; `schermate.py` senza `[NO]`, o ogni `[NO]` spiegato; schermate e rapporto salvati fra gli esiti. Senza schermate l'esito è "non verificato" e il lavoro non è finito |
 | Lighthouse Prestazioni, Accessibilità, Best practice, SEO | 100 in ognuno di 5 giri con il profilo mobile e di 5 con quello desktop, ognuno in un Chrome nuovo, sul build servito con le regole del server della consegna; dove 100 non è raggiungibile, ogni punto perso spiegato con la sua causa misurata |
 | Lighthouse Agentic Browsing | tutti i controlli superati, se la versione installata ha la categoria |
 | Core Web Vitals reali | LCP ≤ 1,5 s, INP ≤ 100 ms, CLS ≤ 0,05 al 75° percentile (le soglie "buone" di Google sono 2,5 s, 200 ms e 0,1) |
@@ -301,7 +303,7 @@ Gli strumenti online vogliono un indirizzo pubblico. Prima della pubblicazione s
 
 ## Regressioni visive e grafica approvata
 
-- Schermate di riferimento alle larghezze 360×800, 390×844, 768×1024, 1024×768, 1280×800, 1440×900, 1920×1080, nei due temi, confrontate a ogni modifica, in Chromium, Firefox e WebKit: pagina intera e ogni sezione in cima, barra prima e dopo lo scorrimento, barra di contatto, menu aperto, una domanda aperta, modulo con errori e inviato, stati al passaggio del puntatore.
+- Schermate di riferimento alle larghezze 360×800, 390×844, 768×1024, 1024×768, 1280×800, 1440×900, 1920×1080, 2560×1300, nei due temi, confrontate a ogni modifica, in Chromium, Firefox e WebKit: pagina intera e ogni sezione in cima, barra prima e dopo lo scorrimento, barra di contatto, menu aperto, una domanda aperta, modulo con errori e inviato, stati al passaggio del puntatore.
 - Fotogrammi delle animazioni a 0, 100, 200, 400, 800 e 1600 ms da ogni avvio, con il tempo controllato da un orologio finto (`page.clock`).
 - Confronto con pixelmatch con soglia 0,1 per pixel e al massimo lo 0,1% di pixel diversi per schermata; i controlli sezione per sezione usano ritagli con fattore di scala 2.
 - Schermate stabili: Chromium avviato con `--disable-threaded-animation` (altrimenti il compositore fotografa a volte uno stato vecchio di un'animazione in pausa); le schermate a pagina intera allungano la finestra all'altezza del documento invece di usare `fullPage` di Playwright, che fa ripartire le animazioni CSS.

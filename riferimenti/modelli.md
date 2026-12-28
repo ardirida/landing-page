@@ -10,12 +10,14 @@ Modelli pronti da compilare e inoltrare, per qualunque settore. I segnaposto son
 - Elenco delle ricerche da fare
 - Scheda per il lavoro fuori rete
 - Documento dello studio e delle proposte
+- Scheda visiva
 - Documento del tono di voce
 - Documento dei testi
 - Messaggi del modulo
 - Pagina 404
 - Copione della prova a mano
 - Rapporto del revisore
+- Rapporto della revisione visiva
 - Rapporto delle modifiche
 - Rapporto di consegna
 - Rapporto del controllo periodico
@@ -77,79 +79,79 @@ Esempio: "Studio Dentistico Rossi S.r.l., P. IVA 01234567890, sede in via Roma 1
 
 IMPORTANTI
 
-10. Il primo appuntamento è gratuito o a pagamento? Entro quanti giorni lo date? Il preventivo è scritto, e in quanto tempo lo consegnate?
+10. Facoltativa, ma aiuta molto la grafica: c'è qualche sito, anche di un altro settore, che vi piace o che non sopportate? Basta il nome o l'indirizzo e una parola sul perché.
+Esempio: "Ci piace il sito di un hotel di montagna: calmo, foto grandi. Non sopportiamo le pagine piene di scritte che si muovono."
+
+11. Il primo appuntamento è gratuito o a pagamento? Entro quanti giorni lo date? Il preventivo è scritto, e in quanto tempo lo consegnate?
 Esempio: "Prima visita 50 euro, di solito entro una settimana. Preventivo scritto voce per voce, il giorno stesso."
 
-11. Che cosa potete promettere per iscritto a ogni cliente, sempre, senza eccezioni?
+12. Che cosa potete promettere per iscritto a ogni cliente, sempre, senza eccezioni?
 Esempio: "Il prezzo del preventivo non cambia senza il suo sì. Ogni cura si spiega prima di cominciare."
 
-12. Che garanzia date sul vostro lavoro? Che cosa copre, per quanto tempo, che cosa esclude? È scritta in un contratto o nel preventivo?
+13. Che garanzia date sul vostro lavoro? Che cosa copre, per quanto tempo, che cosa esclude? È scritta in un contratto o nel preventivo?
 Esempio: "Cinque anni sugli impianti, scritti nel preventivo. Non copre i danni da trauma."
 
-13. Possiamo pubblicare i prezzi? Se sì, quali, e con l'IVA inclusa o esclusa? Se no, da che cosa dipende il prezzo?
+14. Possiamo pubblicare i prezzi? Se sì, quali, e con l'IVA inclusa o esclusa? Se no, da che cosa dipende il prezzo?
 Esempio: "Solo l'igiene, 80 euro IVA inclusa. Per il resto dipende dal numero di denti da curare e dai materiali."
 
-14. Chi lavora con voi e chi fa che cosa? Possiamo scrivere i vostri nomi sulla pagina, anche senza foto?
+15. Chi lavora con voi e chi fa che cosa? Possiamo scrivere i vostri nomi sulla pagina, anche senza foto?
 Esempio: "La dottoressa Rossi fa impianti e chirurgia, il dottor Bianchi gli apparecchi, poi due igieniste e una persona in segreteria. I nomi dei due dottori sì, gli altri no."
 
-15. Quante richieste nuove riuscite a seguire in una settimana? Se in un giorno ne arrivassero dieci, riuscireste a rispondere a tutti in giornata?
+16. Quante richieste nuove riuscite a seguire in una settimana? Se in un giorno ne arrivassero dieci, riuscireste a rispondere a tutti in giornata?
 Esempio: "Fino a 20 a settimana. Sì, la segreteria richiama tutti in giornata."
 
-16. Quali domande vi fanno sempre i clienti, al telefono o al primo incontro?
+17. Quali domande vi fanno sempre i clienti, al telefono o al primo incontro?
 Esempio: "Quanto costa? Fa male? Quante sedute servono? Si può pagare a rate?"
 
-17. Perché un cliente dovrebbe scegliere voi? Che cosa fate diversamente dagli altri, da quello che avete visto?
+18. Perché un cliente dovrebbe scegliere voi? Che cosa fate diversamente dagli altri, da quello che avete visto?
 Esempio: "Altrove il preventivo cambia a metà cura. Noi lo scriviamo voce per voce e non lo cambiamo."
 
-18. Avete qualcosa che gli altri non hanno e che si può mostrare: dati vostri, casi documentati, un modo di lavorare con un nome, foto o video veri del vostro lavoro?
+19. Avete qualcosa che gli altri non hanno e che si può mostrare: dati vostri, casi documentati, un modo di lavorare con un nome, foto o video veri del vostro lavoro?
 Esempio: "Facciamo la TAC in studio, così il piano di cura è pronto il giorno stesso. Abbiamo foto vere dello studio e delle attrezzature."
 
-19. Quali concorrenti conoscete nella vostra zona, anche senza sito? A chi sono andati gli ultimi clienti che avete perso, e perché?
+20. Quali concorrenti conoscete nella vostra zona, anche senza sito? A chi sono andati gli ultimi clienti che avete perso, e perché?
 Esempio: "Due studi in città, che si chiamano NOME e NOME, e una catena di centri dentistici in periferia. Gli ultimi due pazienti persi sono andati alla catena, per il prezzo."
 
-20. Usate WhatsApp per lavoro? Va bene se i clienti vi mandano lì foto o documenti?
+21. Usate WhatsApp per lavoro? Va bene se i clienti vi mandano lì foto o documenti?
 Esempio: "Sì, con WhatsApp Business. Le foto delle lastre ci aiutano a capire prima."
 
 UTILI PER COMPLETARE
 
-21. Come si svolge il lavoro, passo per passo, dal primo contatto alla fine?
+22. Come si svolge il lavoro, passo per passo, dal primo contatto alla fine?
 Esempio: "Telefonata, prima visita con lastra, preventivo, cure in due o tre sedute, controllo dopo sei mesi."
 
-22. Quanto durano di solito i servizi principali?
+23. Quanto durano di solito i servizi principali?
 Esempio: "Igiene 45 minuti. Un impianto: intervento di un'ora, poi tre mesi prima della corona."
 
-23. Come si paga: acconto, a fine lavoro, a rate, con quali metodi?
+24. Come si paga: acconto, a fine lavoro, a rate, con quali metodi?
 Esempio: "Acconto del 30% all'inizio, il resto a fine cura. Carta, bonifico, rate senza interessi fino a 12 mesi."
 
-24. Aiutate i clienti con documenti, rimborsi o detrazioni?
+25. Aiutate i clienti con documenti, rimborsi o detrazioni?
 Esempio: "Sì, diamo la fattura per la detrazione e compiliamo i moduli delle assicurazioni sanitarie."
 
-25. Con i clienti date del tu o del Lei?
+26. Con i clienti date del tu o del Lei?
 Esempio: "Del Lei, tranne con i ragazzi."
 
-26. Che cosa avete già: logo, colori, caratteri, foto con il permesso di usarle, testi, profili social, scheda Google, accesso a Search Console o alle statistiche del sito, un elenco delle richieste ricevute?
+27. Che cosa avete già: logo, colori, caratteri, foto con il permesso di usarle, testi, profili social, scheda Google, accesso a Search Console o alle statistiche del sito, un elenco delle richieste ricevute?
 Esempio: "Il logo in PDF, la scheda Google, una pagina Facebook. Le foto dello studio sono nostre. In un foglio segniamo da dove arriva ogni paziente nuovo."
 
-27. Potete mandarci il testo delle ultime 30 richieste ricevute (email, messaggi, appunti delle telefonate), togliendo nomi, numeri e indirizzi? Ci servono le parole che usano i clienti, non chi sono.
+28. Potete mandarci il testo delle ultime 30 richieste ricevute (email, messaggi, appunti delle telefonate), togliendo nomi, numeri e indirizzi? Ci servono le parole che usano i clienti, non chi sono.
 Esempio: "Vi mandiamo una ventina di email, con i nomi cancellati."
 
-28. C'è qualcosa che non volete sulla pagina?
+29. C'è qualcosa che non volete sulla pagina?
 Esempio: "Nessuna foto dei pazienti. Nessun prezzo degli impianti."
 
-29. Dove sarà pubblicata la pagina (fornitore e piano dell'hosting) e chi ne ha gli accessi?
+30. Dove sarà pubblicata la pagina (fornitore e piano dell'hosting) e chi ne ha gli accessi?
 Esempio: "Hosting condiviso con PHP, gli accessi li ha il nostro tecnico."
 
-30. Vi servono mappe, video, prenotazioni online, chat o statistiche di altri fornitori?
+31. Vi servono mappe, video, prenotazioni online, chat o statistiche di altri fornitori?
 Esempio: "Ci piacerebbe la mappa per arrivare allo studio."
 
-31. Quante persone lavorano nell'impresa e qual è, a grandi linee, il fatturato annuo? Il sito riceve contributi pubblici? Ci serve per sapere quali obblighi di accessibilità valgono.
+32. Quante persone lavorano nell'impresa e qual è, a grandi linee, il fatturato annuo? Il sito riceve contributi pubblici? Ci serve per sapere quali obblighi di accessibilità valgono.
 Esempio: "Siamo in sei, fatturato sotto i due milioni, nessun contributo."
 
-32. Siete iscritti a un ordine o a un albo, e in quale Paese avete preso il titolo? La vostra attività ha bisogno di un'autorizzazione? Vi siete impegnati a usare un organismo di conciliazione per le controversie con i clienti? Il vostro settore ha regole sulla pubblicità che conoscete?
+33. Siete iscritti a un ordine o a un albo, e in quale Paese avete preso il titolo? La vostra attività ha bisogno di un'autorizzazione? Vi siete impegnati a usare un organismo di conciliazione per le controversie con i clienti? Il vostro settore ha regole sulla pubblicità che conoscete?
 Esempio: "Albo degli odontoiatri di Bergamo, laurea in Italia. Nessuna conciliazione. Sappiamo che non possiamo fare promozioni."
-
-33. C'è qualche sito, anche di un altro settore, che vi piace molto o che non sopportate? Basta il nome o l'indirizzo e una parola sul perché.
-Esempio: "Ci piace il sito di un hotel di montagna: calmo, foto grandi. Non sopportiamo le pagine piene di scritte che si muovono."
 
 Grazie. Se una domanda non è chiara, rispondete pure "non so": la sistemiamo insieme.
 
@@ -339,8 +341,11 @@ Comunicazione: canali e formati, che cosa funziona e che cosa no con le frasi ci
 ## Tono di voce
 Rimando al documento del tono di voce.
 
+## Direzione artistica
+Rimando alla scheda visiva. Varianti proposte con la frase di ciascuna, voti, scelta e motivo delle scartate; lo stesso per i loghi.
+
 ## Struttura della pagina
-Per sezione: ruolo, dubbio a cui risponde, che cosa sa il lettore dopo, query, invito, contenuti di legge.
+Per sezione: ruolo, dubbio a cui risponde, che cosa sa il lettore dopo, che cosa c'è da guardare, query, invito, contenuti di legge.
 Barra di contatto, percorsi, domande frequenti scelte dai dati, posto per le recensioni future.
 
 ## Piano tecnico
@@ -366,6 +371,30 @@ Per ogni pagina proposta: intento, query, domande da coprire (comprese le ricerc
 
 ## Domande per il cliente
 Voci D-NN nella forma del modello "Domanda per il cliente".
+```
+
+## Scheda visiva
+
+Una pagina, scritta prima di costruire e riletta prima di ogni sezione ([direzione-artistica.md](direzione-artistica.md), sezione "Scheda visiva"). Dopo la scelta fra le varianti si aggiorna con quella scelta.
+
+```
+# Scheda visiva di NOME_IMPRESA
+Data: AAAA-MM-GG. Intensità: sobria | decisa | spinta, e da dove viene (richiesta, studio, valore di partenza).
+
+Concetto: UNA FRASE che lega mestiere, pubblico e sensazione.
+Tratti: È / NON È (tre o quattro).
+Elemento firma: CHE COSA, da dove viene, dove compare.
+Tema che comanda: chiaro | scuro, e perché.
+Luce: da quale parte, di che ora.
+
+| Ruolo | Carattere e assi | Dove |
+| Token | Chiaro | Scuro | Contrasto misurato con che cosa |
+| Sezione | Composizione | Che cosa si guarda | Movimento | Sul telefono |
+| Immagine | Fonte (cliente, archivio, generata, scena) | File | Licenza | Posto |
+
+Questa pagina non farà: TRE COSE.
+
+Critica: potrebbe essere di un concorrente? quale luogo comune le somiglia di più? che cosa resta dopo dieci secondi? qual è la parte più prevedibile, e con che cosa la si sostituisce?
 ```
 
 ## Documento del tono di voce
@@ -517,6 +546,25 @@ NON CONTROLLABILE: CHE COSA NON HAI POTUTO VERIFICARE E PERCHÉ, oppure "niente"
 ```
 
 La fonte è il requisito, la regola o la risposta del cliente da cui il lavoro si scosta. Chi corregge aggiunge a ogni rilievo accettato la correzione e la nuova verifica, e a ogni rilievo respinto il motivo.
+
+## Rapporto della revisione visiva
+
+Il revisore riceve le schermate, il concetto e la griglia, e nient'altro ([direzione-artistica.md](direzione-artistica.md), sezione "Revisione visiva con le schermate"). Qui il gusto è materia di giudizio.
+
+```
+Sembra fatta da un modello? sì | no, perché: UNA FRASE
+
+I cinque punti più brutti, dal peggiore:
+1. FILE DELLA SCHERMATA, dove: CHE COSA SI VEDE, perché stona, come lo cambieresti
+
+| Voce della griglia | Voto (1-5) | Difetto visto, con parole precise |
+Media: N,N. Sotto soglia: VOCI, oppure "nessuna".
+
+Confronto senza nomi con le altre quattro: per ogni voce, la peggiore delle cinque e perché.
+NON GIUDICABILE: CHE COSA MANCAVA (movimento, stati, larghezze), oppure "niente"
+```
+
+Cinque punti ci sono sempre: in una pagina ottima sono piccoli, e si scrive che lo sono.
 
 ## Rapporto delle modifiche
 

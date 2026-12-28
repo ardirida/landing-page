@@ -18,7 +18,7 @@
 - Soglie "buone" di Google per i Core Web Vitals, al 75° percentile delle visite reali, separando telefono e computer: LCP entro 2,5 s, INP entro 200 ms, CLS entro 0,1.
 - Obiettivo di questa skill, più severo: LCP ≤ 1,5 s, INP ≤ 100 ms, CLS ≤ 0,05 nelle visite reali; in laboratorio Lighthouse 100 in Prestazioni, Accessibilità, Best practice e SEO, con il profilo mobile e con quello desktop, in ognuno dei 5 giri; nella categoria Agentic Browsing tutti i controlli superati.
 - Dove 100 non è raggiungibile (per esempio per un servizio esterno indispensabile o un limite dell'hosting), ogni punto perso ha la causa misurata e scritta, con che cosa servirebbe per recuperarlo.
-- Tetti per la prima visita: HTML sotto 50 KB compressi, CSS critico sotto 14 KB, JavaScript del primo schermo sotto 50 KB compressi, immagine LCP sotto 150 KB.
+- Tetti per la prima visita: HTML sotto 50 KB compressi, CSS critico sotto 14 KB compressi, JavaScript del primo schermo sotto 50 KB compressi, immagine del primo schermo sotto 100 KB sul telefono e 200 KB sul computer. Sono larghi: una pagina con vetro, scene e due caratteri ha HTML e CSS in 5 KB compressi, quindi il CSS non si taglia mai per stare in un tetto.
 - Oltre ai tetti, un budget di peso per pagina diviso fra HTML, CSS, JavaScript, caratteri e immagini, fissato dalle misure e verificato da una prova a ogni build: è la difesa per i telefoni vecchi e la rete debole.
 - Dell'esperienza della pagina Google usa nel ranking solo i Core Web Vitals; HTTPS e l'assenza di interstiziali invadenti non fanno salire di posizione, e un punteggio perfetto non garantisce posizioni (Google Search Central, "Understanding page experience in Google Search results", pagina del 22/09/2026). Lighthouse 100 si persegue per le persone e per la conversione, e al cliente lo si presenta così.
 
@@ -70,6 +70,16 @@ In Lighthouse 13.8.0 (rilascio del 9/12/2026, `core/config/default-config.js`; p
   - caratteri incorporati in base64 nel CSS: HTML 108,5 KB, LCP mobile 1.353 ms (meglio del 10%) ma FCP 1.316 ms (peggio del 46%) e CLS desktop 0,011: da escludere;
   - foto incorporate, anche sotto la piega e con `loading="lazy"`: HTML 274,6 KB, Prestazioni mobile 94 in 5 giri su 5, LCP 2.702 ms, e la CSP deve ammettere `data:` per le immagini: da escludere;
   - favicon SVG incorporata: 379 byte, nessun effetto, ma Google vuole una favicon raster a un URL.
+- Quanto margine c'è per la grafica (Lighthouse 13.8.0, 28/12/2026, tre giri per peso sul profilo mobile, server locale con Brotli, foto del primo schermo come elemento LCP, due caratteri, vetro, grana e animazioni legate allo scorrimento):
+
+  | Peso della foto | LCP | Prestazioni |
+  |---|---|---|
+  | 30 KB | 1,13 s | 100 |
+  | 60 KB | 1,36 s | 100 |
+  | 100 KB | 1,50 s | 100 |
+  | 150 KB | 1,80 s | 99-100 |
+
+  In linea si aggiunge il tempo di risposta dell'hosting, quindi il tetto resta 100 KB. Un'immagine che copre tutto lo schermo per Chrome è uno sfondo e non un elemento LCP: allora conta il titolo, ma il peso si tiene uguale per chi guarda.
 - Il bilancio dei caratteri incorporati si rimisura se i sottoinsiemi diventano molto più piccoli.
 - HTML, CSS, JavaScript e JSON-LD si minimizzano, conservando gli spazi che separano le parole fra elementi in linea.
 
@@ -94,6 +104,7 @@ In Lighthouse 13.8.0 (rilascio del 9/12/2026, `core/config/default-config.js`; p
   U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B7, U+00BB, U+00C0, U+00C8-00C9, U+00CC, U+00D2, U+00D9, U+00E0, U+00E8-00E9, U+00EC, U+00F2, U+00F9, U+2018-2019, U+201C-201D, U+2026, U+20AC
   ```
 
+- `python3 SKILL_DIR/script/caratteri.py` fa tutto in un passo: versione, licenza, assi, sottoinsieme, riserva e CSS ([direzione-artistica.md](direzione-artistica.md), sezione "Caratteri"). Fissare gli assi conta più di tutto: lo stesso carattere da titolo passa da 60 KB con tutti gli assi a 8 KB con uno stile solo.
 - Il sottoinsieme si rifà quando i testi aggiungono glifi nuovi, partendo dai file del carattere usati nella grafica approvata: un'altra versione dello stesso carattere può avere larghezze diverse e cambia l'impaginazione (in un caso misurato differivano le larghezze di 214 glifi su 226).
 - `font-display: swap` o `optional`, con un carattere di riserva le cui metriche sono corrette con `size-adjust`, `ascent-override`, `descent-override`, `line-gap-override`, così il passaggio non sposta il testo.
 - Precaricamento, con `crossorigin`, di tutti i file usati nel primo schermo, compreso il peso del testo in grassetto e non solo quello del titolo; un peso usato solo da una certa larghezza si precarica con `media` (per esempio `media="(min-width: 64rem)"`). Su una landing reale precaricare anche il peso 600 ha portato l'FCP mobile da 1.202 a 902 ms; senza precaricamenti l'FCP saliva a 1.502 ms e compariva un CLS desktop di 0,011.

@@ -35,13 +35,16 @@ Ogni file ha un nome descrittivo in minuscolo con trattini (per esempio `logo-or
 
 ## Logo
 
-Se il logo non c'è, si progetta dopo lo studio di concorrenza e posizionamento, da un'idea che racconta il mestiere senza spiegarlo:
-- **Forma:** di norma un logotipo (il nome composto con un carattere scelto e curato nella spaziatura); un simbolo solo se ha un significato legato all'offerta e resta riconoscibile a 16 px.
+Se il logo non c'è, si progetta dopo lo studio di concorrenza e posizionamento, da un'idea che racconta il mestiere senza spiegarlo. Non se ne consegna mai uno solo: si propongono cinque strade nella pagina di scelta ([direzione-artistica.md](direzione-artistica.md), sezione "Cinque varianti e cinque loghi"), e l'attività ne sceglie una.
+- **Forma:** di norma un logotipo, cioè il nome composto con un carattere vero; un simbolo solo se ha un significato legato all'offerta e resta riconoscibile a 16 px. Le cinque proposte cambiano genere: un nome in minuscolo, uno in maiuscolo, una targa piena, un segno con il nome accanto, un'insegna con le grazie.
+- **Come si disegna:** mai a mano libera. `python3 SKILL_DIR/script/logo.py --testo NOME --carattere FILE --uscita brand/proposte/1.svg` prende contorni e spaziatura dal carattere e scrive un tracciato per lettera, nel colore ereditato, con lo spessore dell'asta fra le misure stampate. Poi si fa **un intervento solo**, su una lettera o su una coppia, con lo stesso spessore: per un idraulico le due elle che si uniscono nella curva del sifone, per un dentista il punto della i che diventa una luce, per un fornaio la o tagliata come una pagnotta. Due interventi nello stesso logo si annullano.
+- **Come si giudica:** `python3 SKILL_DIR/script/schermate.py --loghi brand/proposte --uscita CARTELLA` li mette in un foglio, su fondo chiaro, su fondo scuro, a 32 e a 16 px. Si scarta quello in cui le lettere si toccano senza volerlo, quello che a 16 px diventa una macchia, quello che ha bisogno della spiegazione per essere visto, quello che ricorda un marchio noto (una emme ad archi gialla ricorda una catena di panini: basta il colore a cambiare tutto).
+- **Nome e motivo:** `--titolo` e `--motivo` danno a ogni proposta un nome e una frase, che compaiono nella pagina di scelta.
 - **Varianti:** orizzontale, verticale, simbolo da solo; positivo e negativo; a un colore; per fondo chiaro e scuro alla stessa altezza ottica, previste nei file fin dall'inizio.
 - **Regole d'uso:** area di rispetto (per esempio l'altezza della lettera più alta del nome), dimensione minima a schermo e in stampa, usi vietati (deformare, cambiare colori, aggiungere ombre, ricomporre il nome con un altro carattere).
 - **File:** SVG con i testi convertiti in tracciati, così non richiede un carattere installato, `viewBox` corretto, nessun elemento superfluo; licenza del carattere verificata per l'uso in un logo.
 - **Dati strutturati:** un PNG quadrato da 512×512 px su fondo bianco, a un indirizzo stabile, per il `logo` di `Organization` ([seo-geo-e-locale.md](seo-geo-e-locale.md)).
-- **Prova:** leggibile a 16, 32 e 180 px, su fondo chiaro e scuro, in bianco e nero.
+- **Prova:** il logo scelto si riguarda dentro la barra della pagina, nell'icona del sito e in bianco e nero.
 - **Nome e marchio nuovi:** se lo studio propone un nome, un logotipo o un marchio nuovo, si segnala al cliente che prima di investirci serve una ricerca di anteriorità per somiglianza, non solo per identità, nelle classi di Nizza pertinenti, sulle banche dati dei marchi (TMview, EUIPO eSearch, UIBM), e si controlla la disponibilità dei domini. Una ricerca web generica non sostituisce quella di anteriorità.
 - Nella pagina il logo si usa in SVG con il suo disegno originale ([design-e-contenuti.md](design-e-contenuti.md)).
 
@@ -110,7 +113,7 @@ Si produce in HTML che si apre senza rete (caratteri e immagini nella cartella) 
 
 ## Come si producono i file
 
-- Logo e icone si disegnano in SVG; immagini Open Graph, social e firma si compongono come modelli HTML e CSS con i token del brand e si convertono in PNG con uno script (per esempio con il browser senza interfaccia di Playwright o con una libreria di immagini), così ogni immagine si rigenera identica dopo una modifica.
+- Il logo si compone con `logo.py`, le icone si disegnano in SVG; immagini Open Graph, social e firma si compongono come modelli HTML e CSS con i token del brand e si convertono in PNG con uno script (per esempio con il browser senza interfaccia di Playwright o con una libreria di immagini), così ogni immagine si rigenera identica dopo una modifica.
 - Lo script controlla che gli strumenti necessari ci siano e, se mancano, dice come installarli; si rilancia senza danni e sostituisce i file solo a conversione riuscita ([codice-e-struttura.md](codice-e-struttura.md)).
 - PNG ottimizzati senza perdita visibile; metadati tolti.
 

@@ -36,7 +36,8 @@ Ogni livello si somma al precedente. Lo studio procede con i livelli che ci sono
 ## Controllo all'avvio
 
 Prima dello studio si accerta, senza chiedere niente a nessuno:
-- quali strumenti offre l'ambiente: ricerca web e lettura delle pagine; un browser per le pagine costruite con JavaScript (Playwright, o l'estensione Claude in Chrome nel browser della persona); Python 3 per gli script, con una richiesta di prova verso la rete;
+- che cosa si può fare per la grafica: `python3 SKILL_DIR/script/ambiente.py` prova browser, calcolo delle scene 3D, strumenti per i caratteri, Node, registro npm e archivio di foto libere, e per ogni voce che manca dà il rimedio. La sua ultima riga si riporta a chi ha chiesto il lavoro, insieme al modello e all'impegno con cui si lavora se sono sotto il massimo disponibile, perché sulla grafica si vede; intanto si prosegue con l'alternativa che lo script indica;
+- quali strumenti offre l'ambiente: ricerca web e lettura delle pagine; un browser per le pagine costruite con JavaScript (quello trovato da `ambiente.py`, Playwright, o l'estensione Claude in Chrome nel browser della persona); Python 3 per gli script, con una richiesta di prova verso la rete;
 - se le variabili `OPENAI_API_KEY` e `ANTHROPIC_API_KEY` esistono, senza leggerne né stamparne il valore (`[ -n "${OPENAI_API_KEY:-}" ] && echo presente`);
 - quali file sono già nella cartella dei materiali ([metodo-di-lavoro.md](metodo-di-lavoro.md), sezione "Fatti, fonti e marcatori"): esportazioni di Search Console, statistiche, CRM, recensioni, catture del browser, foto dei materiali fuori rete.
 
@@ -129,6 +130,7 @@ Condizioni lette a dicembre 2026, da rileggere prima di usare uno strumento nuov
 - i termini d'uso di OpenAI, in vigore dal 1° gennaio 2026, vietano di estrarre dati o risposte dai suoi servizi "automatically or programmatically": l'app ChatGPT la usa la persona, l'API si usa con lo script;
 - le condizioni dell'API Gemini sulla ricerca con Google vietano di conservare, analizzare o raccogliere in modo automatico risposte e link;
 - i completamenti di Google (`suggestqueries.google.com`, senza robots.txt alla data) e di Bing si leggono con le regole dello studio: almeno un secondo fra due richieste e poche centinaia di richieste in tutto ([studio-e-proposte.md](studio-e-proposte.md), sezione "Parole chiave");
+- le foto libere si cercano con `immagini.py`, che rispetta le condizioni delle due fonti: la WordPress Photo Directory pubblica solo foto CC0, a piena risoluzione e con un'API senza chiave; Openverse senza registrazione concede dieci ricerche al giorno (intestazioni della risposta lette il 28/12/2026) e indicizza anche fonti che consegnano copie ridotte, che lo script esclude. Unsplash, Pexels e Pixabay chiedono una chiave: si usano solo se chi chiede il lavoro ne ha una. CC0 e CC BY permettono uso commerciale e modifiche, ma non danno il consenso delle persone ritratte né i diritti su marchi e opere visibili: quelle foto si scartano;
 - un browser automatico, o l'estensione Claude in Chrome, si usa solo dove robots.txt e condizioni permettono di leggere così, per esempio sulle pagine dei concorrenti costruite con JavaScript; le verifiche anti bot non si aggirano.
 
 Costi:

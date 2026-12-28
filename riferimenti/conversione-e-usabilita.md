@@ -66,7 +66,7 @@ In quei secondi chi arriva sa che cosa, per chi, a che prezzo e perché fidarsi.
 
 ## Ordine delle sezioni
 
-L'ordine segue le domande di chi decide. Struttura di partenza per un'attività di servizi, da adattare all'offerta e alla ricerca sul pubblico:
+L'ordine segue le domande di chi decide. Fra il primo schermo e il piè di pagina stanno sei o sette sezioni: con meno la pagina non risponde, con di più nessuno arriva in fondo. Struttura di partenza per un'attività di servizi, da adattare all'offerta e alla ricerca sul pubblico:
 1. primo schermo;
 2. il bisogno, nelle parole di chi visita;
 3. l'offerta: servizi, per chi, dove;
@@ -81,17 +81,15 @@ Struttura di partenza per un prodotto o un servizio che si usa in rete (un'appli
 1. primo schermo con occhiello, `h1` che riprende la domanda di chi cerca, una frase che dice che cosa fa e senza che cosa (per esempio senza registrazione, senza carta), invito principale, invito secondario "Guarda come funziona", nota sotto l'invito;
 2. il problema, detto come domanda;
 3. come funziona, in tre passi, ognuno con la schermata vera;
-4. che cosa si vede nel prodotto, con le schermate;
-5. i limiti dichiarati;
-6. i numeri, ognuno con la sua fonte;
-7. perché costa quello che costa, o perché è gratis;
-8. che cosa succede ai dati, con il link all'informativa;
-9. domande frequenti;
-10. chiusura con l'invito e la nota;
-11. piè di pagina con chi gestisce il servizio, informativa, accessibilità, condizioni e contatto.
+4. che cosa si vede nel prodotto, con le schermate e i limiti dichiarati;
+5. i numeri, ognuno con la sua fonte;
+6. perché costa quello che costa, o perché è gratis;
+7. domande frequenti, compreso che cosa succede ai dati, con il link all'informativa;
+8. chiusura con l'invito e la nota;
+9. piè di pagina con chi gestisce il servizio, informativa, accessibilità, condizioni e contatto.
 
-- Ogni sezione risponde a una domanda vera di chi decide, in quell'ordine; le altre si uniscono o si tolgono. Una landing generata da un costruttore visuale o da un assistente tende ad accumulare sezioni (annuncio, matrice delle funzioni, integrazioni, ruoli, confronto, casi d'uso, calcolatore): ognuna si giustifica con la domanda a cui risponde, o esce.
-- Prima dei testi, per ogni sezione si scrive una scheda: ruolo; dubbio del lettore a cui risponde; che cosa sa chi legge dopo averla letta; componenti; gruppo di query servito; invito all'azione, oppure "nessuno" se la sezione prepara la successiva; fonti dei fatti; vincoli (per esempio l'`h1` per intero nel primo schermo).
+- Ogni sezione risponde a una domanda vera di chi decide, in quell'ordine; le altre si uniscono o si tolgono. Due sezioni vicine non hanno mai la stessa composizione ([direzione-artistica.md](direzione-artistica.md), sezione "Composizione"). Una landing generata da un costruttore visuale o da un assistente tende ad accumulare sezioni (annuncio, matrice delle funzioni, integrazioni, ruoli, confronto, casi d'uso, calcolatore): ognuna si giustifica con la domanda a cui risponde, o esce.
+- Prima dei testi, per ogni sezione si scrive una scheda: ruolo; dubbio del lettore a cui risponde; che cosa sa chi legge dopo averla letta; che cosa c'è da guardare; componenti; gruppo di query servito; invito all'azione, oppure "nessuno" se la sezione prepara la successiva; fonti dei fatti; vincoli (per esempio l'`h1` per intero nel primo schermo).
 - In fondo alle schede, una tabella assegna ogni contenuto obbligatorio (dati societari, informativa e sua versione, consensi, IVA nei prezzi) al componente che lo ospita.
 - Ogni sezione ha un `h2` che risponde a una domanda reale, apre con la risposta diretta e, dove viene naturale, chiude con l'azione principale.
 - Le domande frequenti si scelgono fra domande reali (suggerimenti dei motori, "Le persone chiedono anche", forum, domande correlate) che hanno una risposta documentata dal cliente; quelle senza risposta documentata restano fuori ([studio-e-proposte.md](studio-e-proposte.md)). La prima frase della risposta risponde alla domanda.
@@ -128,6 +126,7 @@ Struttura di partenza per un prodotto o un servizio che si usa in rete (un'appli
   - metodo spiegato passo per passo, dal primo contatto alla fine;
   - domande frequenti oneste, complete anche su costi e tempi;
   - chiarezza su zone, orari e servizi, velocità di risposta, cura visiva;
+  - impegni e numeri veri trattati come grafica, non come righe di testo: il foglio del prezzo con le sue voci, la giornata di lavoro come una barra, gli anni di garanzia grandi quanto un titolo ([ricette-visive.md](ricette-visive.md), sezione "Sezioni: sette composizioni");
   - immagini stock o generate usate solo come illustrazioni.
 - Le prove che i concorrenti usano e il cliente non ha (anni, loghi, percentuali, certificazioni, stelle) non si imitano.
 - La struttura prevede fin dall'inizio dove mostrare le recensioni vere quando arriveranno, senza lasciare una sezione vuota.

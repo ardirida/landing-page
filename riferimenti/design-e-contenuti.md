@@ -1,6 +1,6 @@
 # Interfaccia moderna, testi e immagini
 
-Le regole che portano la direzione artistica nel codice e nei testi: brand e tono di voce, sistema di design a token, temi chiaro e scuro, tipografia e colore, layout, telefono, movimento, icone, documento dei testi, leggibilità, immagini e passata di finitura. Traguardo, riferimenti, concetto, scelte estetiche, vetro, composizione, griglia di giudizio e luoghi comuni da evitare sono in [direzione-artistica.md](direzione-artistica.md): ogni scelta viene dal brand, dal pubblico e dal contenuto, non dai valori predefiniti di uno strumento, e accessibilità e prestazioni si raggiungono con la tecnica, senza togliere resa (sezione "Bellezza e punteggi insieme" di quel file).
+Le regole che portano la direzione artistica nel codice e nei testi: brand e tono di voce, sistema di design a token, temi chiaro e scuro, tipografia e colore, layout, telefono, movimento, icone, documento dei testi, leggibilità, immagini e passata di finitura. Il codice da cui si parte è in [ricette-visive.md](ricette-visive.md). Traguardo, riferimenti, concetto, scelte estetiche, vetro, composizione, griglia di giudizio e luoghi comuni da evitare sono in [direzione-artistica.md](direzione-artistica.md): ogni scelta viene dal brand, dal pubblico e dal contenuto, non dai valori predefiniti di uno strumento, e accessibilità e prestazioni si raggiungono con la tecnica, senza togliere resa (sezione "Bellezza e punteggi insieme" di quel file).
 
 ## Indice
 - Brand e tono di voce del cliente
@@ -53,8 +53,8 @@ Le regole che portano la direzione artistica nel codice e nei testi: brand e ton
   - gira dentro `try/catch`, perché con lo storage negato (navigazione privata) il browser lancia un errore: allora la scelta vale solo per quella visita e il tema segue il dispositivo senza rompere la pagina;
   - legge un valore salvato con la data (`{ valore, salvato }`) e lo accetta solo se è uno dei temi ammessi e se ha meno di 12 mesi, la durata dichiarata nell'informativa sui cookie;
   - imposta `data-theme` sulla radice e i `theme-color`.
-- `color-scheme` si imposta per tema, non come `light dark` fisso: `light` sulla radice, `dark` dentro `@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { ... } }` e in `:root[data-theme="dark"]`. Così controlli nativi e barre di scorrimento seguono anche il tema scelto a mano.
-- Gli stessi tre blocchi definiscono i token di ogni componente, pulsanti compresi: un token che manca nel blocco del tema scelto a mano lascia quel tema a metà.
+- Con `light-dark()` ogni token tiene i due valori in una riga: `color-scheme: light dark` sulla radice e `light` o `dark` da soli in `:root[data-theme="light"]` e `:root[data-theme="dark"]`, così token, controlli nativi e barre di scorrimento seguono insieme anche il tema scelto a mano. `color-scheme: light dark` senza le due regole del tema scelto lascia l'interruttore a metà.
+- Dove i browser da servire non hanno `light-dark()`, i token stanno in tre blocchi uguali: radice, `@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { ... } }` e `:root[data-theme="dark"]`, ciascuno con il suo `color-scheme`; un token che manca in uno dei tre lascia quel tema a metà.
 - `theme-color`: due `<meta name="theme-color">` con `media="(prefers-color-scheme: light)"` e `media="(prefers-color-scheme: dark)"`, prima dello script del tema. Con una scelta manuale lo script mette `media="all"` sul meta del tema scelto e `media="not all"` sull'altro, così anche la barra del browser segue la scelta. Con un framework si controlla l'HTML prodotto: alcuni deduplicano i meta per nome e ne lasciano uno solo.
 - Immagini diverse per tema (schermate di un prodotto, illustrazioni) con `<picture>` e `<source media="(prefers-color-scheme: dark)">` e `(prefers-color-scheme: light)`. Con una scelta manuale, lo script nel `head`, che gira prima che il corpo sia letto, riscrive i `media` delle `source` man mano che arrivano (con un `MutationObserver` fermato a `DOMContentLoaded`): per il tema scelto la condizione sul tema diventa `(min-width: 0px)`, per l'altro `not all`; il valore originale resta in un attributo `data-` per tornare al tema del dispositivo. Così si scarica solo l'immagine del tema scelto.
 - Il tema scuro non è l'inversione del chiaro: superfici grigio scuro (non nero puro), testo non bianco puro, colori d'accento meno saturi, ombre sostituite da superfici più chiare per l'elevazione.
@@ -65,7 +65,8 @@ Le regole che portano la direzione artistica nel codice e nei testi: brand e ton
 
 - Scala fluida con `clamp()` fra un minimo leggibile su telefono e un massimo per schermi grandi; corpo del testo almeno 16 px.
 - `text-wrap: balance` per i titoli, `text-wrap: pretty` per i paragrafi; `hyphens: auto` con `lang` corretto dove le colonne sono strette.
-- Righe di 60-75 caratteri (`max-inline-size: 65ch`), interlinea 1,5-1,7 nel corpo, più stretta nei titoli grandi.
+- Righe da 45 a 75 caratteri (sul telefono verso il minimo, sul computer `max-inline-size: 65ch`), interlinea 1,5-1,7 nel corpo, più stretta nei titoli grandi.
+- In un titolo grande nessun articolo, preposizione o numero resta appeso a fine riga: si lega alla parola che segue con uno spazio che non si spezza (`a&nbsp;Bergamo`).
 - Al massimo due famiglie, con pesi scelti per ruolo; caratteri con licenza valida per web, stampa e immagini. I titoli usano i caratteri del brand, mai il carattere di sistema.
 - Nessun grassetto o corsivo inventato dal browser: si servono i pesi e gli stili usati e si imposta `font-synthesis: none`. Con `font-synthesis: none` un corsivo usato ma non servito compare dritto senza avvisi: ogni stile usato nei testi ha il suo file nel sottoinsieme dei caratteri.
 - Cifre tabellari (`font-variant-numeric: tabular-nums`) ovunque i numeri si allineano o cambiano: tabelle, orari, telefono, anni, contatori, tempo che scorre.
@@ -94,7 +95,9 @@ Le regole che portano la direzione artistica nel codice e nei testi: brand e ton
 
 ## Telefono e tocco
 
-- Prima il telefono: ogni sezione e ogni stato si progettano e si guardano prima alla larghezza del telefono, poi si allargano.
+- Telefono e computer si progettano insieme, come due composizioni dello stesso contenuto: chi parte da una sola larghezza finisce per stirare o rimpicciolire l'altra. Il contenuto è lo stesso: niente di importante sparisce sul telefono per farci stare il resto.
+- Il testo dei campi misura almeno 16 px: sotto, i browser di iOS ingrandiscono la pagina al tocco.
+- Sul telefono gli effetti si alleggeriscono: al massimo due superfici sfocate insieme, scene ferme più corte, nessun effetto legato al puntatore.
 - Nessun segno di pagina web sotto il dito: niente lampo grigio al tocco (`-webkit-tap-highlight-color: transparent`, con uno stato premuto proprio al suo posto); `user-select: none` solo sui comandi, mai sul testo informativo come il numero di telefono, che resta copiabile; `-webkit-touch-callout: none` sui comandi, non sui collegamenti `tel:` e `mailto:`, dove il menu di sistema serve.
 - Il rimbalzo e il "trascina per aggiornare" del sistema restano sulla pagina, perché sono comportamenti nativi che chi visita si aspetta; menu e finestre che scorrono hanno `overscroll-behavior: contain`, così lo scorrimento non passa alla pagina sotto.
 - Gli effetti di passaggio del puntatore stanno dentro `@media (hover: hover)`, così non restano accesi dopo il tocco.
@@ -107,11 +110,11 @@ Le regole che portano la direzione artistica nel codice e nei testi: brand e ton
 - Ogni movimento è interrompibile: un'animazione in corso non blocca tocco né tastiera, un menu che si sta aprendo si richiude subito, lo scorrimento morbido verso un'ancora si ferma appena il visitatore scorre.
 - Nulla si muove accanto al testo mentre lo si legge, e nessun effetto ritarda il telefono e WhatsApp. La parallasse si usa su marchio, immagini e motivi, mai sul testo.
 - Nessun festeggiamento animato (per esempio coriandoli) sull'esito dell'invio: chi scrive per un problema è preoccupato, e la conferma si cura con la chiarezza e un movimento sobrio che segnala il cambio di stato.
-- Durate brevi (circa 150-300 ms per le micro-interazioni), curve morbide, solo `transform` e `opacity`.
+- Durate brevi (150-350 ms per le micro-interazioni, 500-900 ms per una scena a tempo), curve morbide, solo `transform` e `opacity`; `transition` elenca le proprietà, mai `transition: all`.
 - View Transitions per il passaggio fra stati (apertura del menu, invio del modulo, cambio di tema), come miglioramento progressivo.
 - Animazioni legate allo scorrimento con `animation-timeline: view()` o `scroll()` dove supportate, altrimenti `IntersectionObserver`; mai un listener di scorrimento che ricalcola il layout.
 - Comparse allo scorrimento solo come miglioramento: lo script marca la radice (per esempio `data-js`) prima del primo disegno, e solo le regole legate a quel segno nascondono gli elementi da far comparire. Senza JavaScript, senza `IntersectionObserver` o con movimento ridotto tutto è visibile da subito; gli elementi della sezione aperta da un'ancora nell'indirizzo si mostrano subito; la stampa li mostra tutti. Lo script toglie e non aggiunge: senza di lui la pagina si legge per intero.
-- Effetti da scegliere secondo il brand, preferendo il CSS alle librerie: luce che segue il puntatore sul vetro, bordi che si accendono vicino al puntatore, inclinazione 3D leggera delle schede, pulsanti magnetici sui primari, barra che si stacca allo scorrimento, barra di avanzamento con `animation-timeline: scroll()`, comparse allo scorrimento una volta sola, comparse a taglio di immagini e riquadri, sezioni a racconto fermo con `position: sticky`, titoli `h2` animati parola per parola con il testo intero letto dai lettori di schermo, cambio di tema con View Transitions.
+- Effetti da scegliere secondo il brand, preferendo il CSS alle librerie: luce che segue il puntatore sul vetro, bordi che si accendono vicino al puntatore, inclinazione 3D leggera delle schede, pulsanti magnetici sui primari, barra che si stacca allo scorrimento, barra di avanzamento con `animation-timeline: scroll()`, comparse a taglio di immagini e riquadri con due `transform` opposti ([ricette-visive.md](ricette-visive.md), sezione "Movimento"), sezioni a racconto fermo con `position: sticky`, titoli `h2` animati parola per parola con il testo intero letto dai lettori di schermo, cambio di tema con View Transitions.
 - Vincoli degli effetti, ognuno con il suo motivo:
   - effetti al puntatore solo dentro `@media (hover: hover) and (pointer: fine)`: sui telefoni non esistono e resterebbero accesi;
   - gli effetti legati al puntatore (luce sul vetro, bordi che si accendono, pulsanti magnetici) non spostano il bersaglio di un clic lontano dal puntatore e non coprono testo;
@@ -129,7 +132,7 @@ Le regole che portano la direzione artistica nel codice e nei testi: brand e ton
 - Scorrimento nativo: niente librerie che dirottano lo scorrimento della pagina; `scroll-behavior: smooth` solo senza `prefers-reduced-motion`; `scroll-margin-top` per le ancore sotto barre fisse.
 - Risposta immediata a ogni azione (stato premuto, caricamento visibile), senza spostamenti del layout.
 - Esclusi, perché rompono un obiettivo fisso:
-  - WebGL e librerie 3D (prestazioni sui telefoni);
+  - librerie 3D e di animazione, e WebGL caricato all'avvio o sui telefoni (prestazioni); la sola eccezione, facoltativa, è lo shader descritto in [ricette-visive.md](ricette-visive.md), sezione "Movimento";
   - rifrazione e aberrazione cromatica con filtri SVG (solo Chromium, scorrimento lento);
   - cursore personalizzato (inesistente sui touch, ostacola chi non è pratico);
   - scorrimento sostituito da una libreria e scorrimento orizzontale (accessibilità e reattività);
@@ -170,8 +173,9 @@ Le regole che portano la direzione artistica nel codice e nei testi: brand e ton
 
 ## Documento dei testi
 
-- Tutti i testi si scrivono in un unico documento prima di toccare l'HTML (modello in [modelli.md](modelli.md)): `title`, meta description, testi visibili sezione per sezione, testi alternativi, etichette, suggerimenti, messaggi d'errore e di conferma del modulo, nomi accessibili, informative, `llms.txt`, testi del JSON-LD e di Open Graph, testo dell'email che il modulo manda all'impresa.
+- Tutti i testi stanno in un unico documento, scritto prima della pagina (modello in [modelli.md](modelli.md)): `title`, meta description, testi visibili sezione per sezione, testi alternativi, etichette, suggerimenti, messaggi d'errore e di conferma del modulo, nomi accessibili, informative, `llms.txt`, testi del JSON-LD e di Open Graph, testo dell'email che il modulo manda all'impresa.
 - Accanto a ogni promessa, numero o fatto sta la fonte; accanto a ogni titolo la query che serve.
+- I titoli del primo schermo e delle sezioni nascono insieme alla composizione che li ospita: nel documento ognuno ha due o tre versioni di lunghezza diversa con la stessa promessa e la stessa parola chiave, si provano nella pagina, e quella scelta torna nel documento, che resta la sola fonte. Un titolo scritto senza vedere dove va obbliga la grafica a fare da contenitore.
 - Il codice prende i testi da lì invece di riscriverli. Tutti i testi, quelli della pagina e i messaggi del JavaScript e del server (errori, conferme, attese, limiti, email all'impresa), stanno in un unico catalogo letto dal build e dal server, con chiavi raggruppate per componente (per esempio `contactForm.sentTitle`) ([codice-e-struttura.md](codice-e-struttura.md), sezione "Testi e numeri"); il build li scrive nell'HTML iniziale, mai il JavaScript, e scrive dallo stesso catalogo anche i messaggi delle pagine o ancore di esito senza JavaScript, così i due percorsi dicono le stesse parole.
 - Le frasi non si compongono concatenando pezzi: si usano modelli di frase intera con segnaposti con un nome (`{phone}`, `{contact}`, `{minutes}`). I plurali stanno scritti per intero nel catalogo e una sola funzione sceglie la forma giusta (nel browser `Intl.PluralRules` con `it-IT`).
 - Una prova automatica controlla che ogni testo pubblicato (pagina, attributi, meta, JSON-LD, `llms.txt`) sia nel documento dei testi.
@@ -246,10 +250,17 @@ Le regole che portano la direzione artistica nel codice e nei testi: brand e ton
 
 ## Immagini che non sembrano generate
 
-- Prima scelta: fotografie vere dell'attività, con il consenso delle persone ritratte. Poi immagini stock con licenza commerciale verificata. Le immagini generate si usano solo con il metodo qui sotto. Render e visualizzazioni di progetti si usano come tali, con una didascalia che dice che sono progetti; le foto di un fotografo portano il credito e la licenza d'uso scritta.
-- Ogni immagine ha una posizione prevista nella struttura della pagina. Se una posizione non ha un'immagine pensata per lei, si toglie invece di riempirla; le immagini inserite in automatico da strumenti, temi o modelli di pagina sono segnaposto da sostituire prima dell'approvazione.
+- Le immagini si procurano prima della grafica, da sé e in quest'ordine; si passa al gradino dopo solo se quello prima non dà un'immagine che regge da sola ([direzione-artistica.md](direzione-artistica.md), sezione "Immagini e materia"):
+  1. fotografie vere dell'attività già fornite, con il consenso delle persone ritratte: `immagini.py --foto FILE` le taglia per telefono e computer entro il peso;
+  2. foto libere per uso commerciale: `immagini.py` cerca, compone il foglio da guardare, scarica la scelta con licenza e provenienza ([fonti-e-automazione.md](fonti-e-automazione.md), sezione "Condizioni d'uso, costi e dati personali");
+  3. lo strumento di generazione dell'ambiente, se c'è, con il metodo qui sotto;
+  4. un oggetto del mestiere disegnato in codice con `scena.py`, oppure una composizione di sola luce e tipografia ([ricette-visive.md](ricette-visive.md)): riescono sempre, senza rete né licenze.
+- Render e visualizzazioni di progetti si usano come tali, con una didascalia che dice che sono progetti; un oggetto disegnato con `scena.py` è un'illustrazione, e il testo alternativo dice che cosa raffigura senza presentarlo come un lavoro dell'impresa. Le foto di un fotografo portano il credito e la licenza d'uso scritta.
+- Titoli, prezzi, orari e tutto ciò che serve a decidere sono testo vero sopra l'immagine, mai disegnati dentro (WCAG 1.4.5).
+- Ogni posizione prevista nella struttura della pagina ha un'immagine pensata per lei. Quelle inserite in automatico da strumenti, temi o modelli di pagina sono segnaposto da sostituire prima dell'approvazione; un riempitivo senza motivo si toglie.
 - Il sistema di immagini fissa soggetti ammessi ed esclusi, luce, inquadrature, trattamento del colore coerente con la palette e rapporto con il vetro e con i due temi; una libreria di prompt lo rende ripetibile.
 - Modello: il più capace disponibile alla data per il fotorealismo, verificandolo; i prompt seguono la sua guida ufficiale e le regole per i testi destinati ad altri strumenti di [metodo-di-lavoro.md](metodo-di-lavoro.md).
+- Senza lo strumento, i prompt si consegnano pronti insieme alla pagina, che intanto usa il gradino successivo.
 - Prompt scritti come la descrizione di uno scatto: soggetto e azione, luogo con dettagli del paese (prese, interruttori, finiture, targhe, vegetazione), ora e direzione della luce, obiettivo e lunghezza focale, apertura e profondità di campo, inquadratura, grana, trattamento del colore coerente con la palette, piccole imperfezioni reali (usura, oggetti fuori posto).
 - Una serie coerente: stessi parametri di luce, obiettivo e colore per tutte le immagini; immagini di riferimento quando il modello le accetta.
 - Nessuna scritta nell'immagine, salvo che sia corretta e voluta.
@@ -262,7 +273,7 @@ Le regole che portano la direzione artistica nel codice e nei testi: brand e ton
 
 ## Passata di finitura
 
-Ogni sezione e ogni stato del modulo che il lavoro crea chiude con una passata di dodici punti, guardati a schermo con schermate stabili (per esempio con Playwright), nei due temi e alle larghezze di 320, 390, 768 e 1440 px, e scritti uno per riga nel rapporto:
+Ogni sezione e ogni stato del modulo che il lavoro crea chiude con una passata di dodici punti, guardati nei fogli di `python3 SKILL_DIR/script/schermate.py --larghezze 320x640,390x844,768x1024,1440x900`, che mettono insieme larghezze e schermi, nei due temi, e scritti uno per riga nel rapporto:
 1. nessun a capo sbagliato, niente fuori dal contenitore, nessuno scorrimento orizzontale;
 2. entrambi i temi, passando dall'uno all'altro a pagina aperta, con l'interruttore e con la preferenza di sistema;
 3. ritmo verticale secondo la scala delle spaziature dei token;
@@ -276,4 +287,4 @@ Ogni sezione e ogni stato del modulo che il lavoro crea chiude con una passata d
 11. i principi di composizione: regione comune, posizione seriale, picco e fine ([direzione-artistica.md](direzione-artistica.md), sezione "Composizione");
 12. nessuno degli effetti esclusi, e i luoghi comuni di [direzione-artistica.md](direzione-artistica.md) verificati uno per uno.
 
-La passata si fa con il browser senza interfaccia; se manca, ogni riga dice "non fatta: manca il browser" e il comando per farla: una riga vuota è un dubbio.
+Se manca il browser, ogni riga dice "non fatta: manca il browser" con il comando per farla, e il criterio della resa visiva resta "non verificato": una riga vuota è un dubbio.
